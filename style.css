@@ -1,0 +1,821 @@
+@font-face {
+    font-family: "MySegoe UI";
+    src: url('fonts/Segoe-UI.woff') format('woff');
+
+
+}
+
+@font-face {
+    font-family: "denistina_en";
+    src: url('fonts/denistina_en.woff') format('woff');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 24px;
+
+
+
+}
+
+.container {
+    max-width: 90%;
+    margin: 0 auto;
+
+
+}
+
+a {
+    text-decoration: none;
+    color: #160F0D;
+}
+
+.knopca {
+    color: white;
+}
+
+.navigation ol li a:hover {
+    color: #B4C2B4;
+    transition: 0.2s;
+}
+
+
+.icons_flex img:hover {
+    filter: brightness(1.2);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.navigation ol {
+    list-style-type: none;
+    display: flex;
+    gap: 82px;
+    flex-wrap: wrap;
+}
+
+h1 {
+    font-family: 'Segoe UI';
+    font-size: 64px;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-family: 'denistina_en';
+    font-size: 64px;
+
+}
+
+h3 {
+    font-family: 'Segoe UI' sans-serif;
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: normal;
+}
+
+.btn {
+    width: 350px;
+    height: 55px;
+    background-color: #A4834B;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    margin-top: 600px;
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 17%;
+
+}
+
+.btn:hover {
+    background-color: #B4C2B4;
+    color: white;
+    border: none;
+}
+
+.btn_two {
+    width: 350px;
+    height: 55px;
+    background-color: #A4834B;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 17%;
+}
+
+.btn_two:hover {
+    background-color: #B4C2B4;
+    color: white;
+    border: none;
+}
+
+.btn_three {
+    width: 30%;
+    height: 56px;
+    background-color: #A4834B;
+    color: white;
+    border: none;
+    border-radius: 15px;
+}
+
+.button_catalog {
+    display: flex;
+    gap: 10px;
+}
+
+.btn_three:hover {
+    background-color: #B4C2B4;
+}
+
+.btn_four {
+    width: 70%;
+    height: 56px;
+    border-width: 1px;
+    border-color: #A4834B;
+    background-color: transparent;
+    color: #A4834B;
+    border: 1px solid#A4834B;
+    border-radius: 15px;
+    text-transform: uppercase;
+    margin-right: 20px;
+    font-size: 24px;
+}
+
+.btn_four:hover {
+    background-color: #B4C2B4;
+    color: white;
+    border: none;
+}
+
+
+header {
+    background-color: #F0E7D9;
+    color: #160F0D;
+    padding: 14px 0;
+    margin: 0 0 0px 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 100%;
+}
+
+.icons_flex {
+    display: flex;
+    gap: 40px;
+}
+
+.two_flex {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 93px;
+    margin-top: 50px;
+    margin-bottom: 162px;
+
+}
+
+.history-card {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+
+
+.two_flex h3 {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 30px;
+    letter-spacing: 7%;
+    margin-bottom: 31px;
+    text-transform: uppercase;
+}
+
+.three_flex {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.script-title {
+    text-align: center;
+    font-family: 'denistina_en', cursive;
+    font-size: 64px;
+    font-weight: normal;
+    margin-bottom: 55px;
+    letter-spacing: 17%;
+}
+
+.script-titletovar {
+    text-align: center;
+    font-family: 'denistina_en', cursive;
+    font-size: 64px;
+    font-weight: normal;
+    margin-top: 165px;
+    margin-bottom: 114px;
+    letter-spacing: 17%;
+}
+
+.script-title {
+    text-align: center;
+    width: 100%;
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+
+.script-title1 {
+    position: absolute;
+    top: 150px;
+    right: 15%;
+    font-size: 64px;
+
+}
+
+.main-title {
+    position: absolute;
+    left: 5%;
+    top: 20%;
+    text-align: left;
+    margin: 0;
+}
+
+.one {
+    flex-wrap: wrap;
+    margin-bottom: 67px;
+    background-image: url(img/горы.png);
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+    height: 800px;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+
+}
+
+.one h1 {
+    font-family: "Segoe UI", sans-serif;
+    font-size: 64px;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 17%;
+    margin-top: 108px;
+}
+
+.one h2 {
+    font-family: 'denistina_en', cursive;
+    font-size: 64px;
+    font-weight: normal;
+    letter-spacing: 17%;
+    margin-bottom: 108px;
+
+}
+
+.two {
+    margin-bottom: 165px;
+}
+
+.three {
+    width: 100%;
+    background-image: url("img/горы2.png");
+    background-size: 100% auto;
+    background-position: bottom center;
+    background-repeat: no-repeat;
+    padding-bottom: 150px;
+    margin-top: 100px;
+}
+
+.image-container {
+    position: relative;
+}
+
+.two_flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 20px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.catalog {
+    width: 24%;
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+    height: 600px;
+    justify-content: space-between;
+}
+
+.button_catalog {
+    display: flex;
+    gap: 10px;
+
+}
+
+
+
+.history-card:nth-child(3) {
+    margin-top: 200px;
+}
+
+.card-text {
+    font-size: 24px;
+    color: #160F0D;
+}
+
+.item-num {
+    font-size: 24px;
+    color: #160F0D;
+    letter-spacing: 78%;
+    margin-bottom: 55px;
+}
+
+.history-card:nth-child(2) {
+    margin-top: 88px;
+}
+
+.history-card:nth-child(3) {
+    margin-top: 201px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFFBF5;
+}
+
+footer {
+    background-color: #F0E7D9;
+    padding: 60px 0 30px;
+    color: #160F0D;
+}
+
+.footer_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 15px;
+}
+
+.footer_container {
+    max-width: 1300;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.footer_column1 {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 64px;
+    line-height: 1;
+    font-weight: normal;
+
+
+}
+
+
+.logo_footer {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 48px;
+    font-weight: 300;
+    line-height: 1;
+
+}
+
+
+
+.icons_flex img:hover {
+    filter: brightness(1.2);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.footer_title {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 3px;
+    text-transform: none;
+    font-weight: 400;
+}
+
+.footer_text,
+.footer_link {
+    font-size: 24px;
+    line-height: 1.4;
+    text-decoration: none;
+    color: #160F0D;
+    display: block;
+    margin-bottom: 3px;
+    font-weight: 300;
+}
+
+
+
+.separator-line {
+    display: block;
+    width: 100%;
+    max-width: 90%;
+    height: 1px;
+    background-color: #160F0D;
+    border: none;
+    margin: 40px auto;
+    opacity: 100%;
+}
+
+.footer_bottom {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding-bottom: 20px;
+}
+
+.footer_bottom:hover {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer_column {
+    width: 100%;
+}
+
+.footer_column1:hover {
+    color: #B4C2B4;
+    cursor: pointer;
+}
+
+.footer_bottom img {
+    width: 38px;
+    height: auto;
+}
+
+.main-title {
+    display: flex;
+    flex-direction: column;
+    font-size: 64px;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    line-height: 1.1;
+    margin-left: 276px;
+}
+
+.line1 {
+    font-size: 64px;
+}
+
+.line2 {
+    font-size: 64px;
+}
+
+.catalog .naz {
+
+
+    margin-top: 31px;
+}
+
+.catalog .price {
+
+    margin-bottom: 31px;
+
+}
+
+.catalog .opis {
+    margin-bottom: 31px;
+}
+
+.product-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.heart-icon {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 24px;
+    height: auto;
+    cursor: pointer;
+
+}
+
+.burger-menu {
+    display: none !important;
+}
+.burger-btn {
+    display: none;
+}
+
+
+@media screen and (max-width: 600px) {
+
+
+    header {
+        height: 70px !important;
+        padding: 10px 0 !important;
+        position: fixed !important;
+        top: 0;
+        width: 100%;
+        z-index: 1000;
+        background-color: #F0E7D9 !important;
+    }
+
+    .logo-img {
+        width: 60px;
+        height: auto;
+    }
+
+    .header-container {
+        width: 95% !important;
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+    }
+
+
+    .navigation,
+    .icons_flex,
+    .desktop-nav,
+    .header-icons {
+        display: none !important;
+    }
+
+
+    .burger-btn {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: space-between !important;
+        width: 30px !important;
+        height: 20px !important;
+        background: none !important;
+        border: none !important;
+        cursor: pointer !important;
+        z-index: 1000 !important;
+        padding: 0 !important;
+    }
+
+
+    .burger-btn span {
+        display: block !important;
+        width: 100% !important;
+        height: 3px !important;
+        background-color: #160F0D !important;
+        transition: 0.3s !important;
+        border-radius: 2px !important;
+    }
+
+
+    .navigation {
+        position: fixed !important;
+        top: 0 !important;
+        right: -100% !important;
+        width: 100% !important;
+        height: 100vh !important;
+        background-color: #FFFBF5 !important;
+        z-index: 999 !important;
+        transition: right 0.4s ease !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+
+    .navigation.active {
+        right: 0 !important;
+    }
+
+    .navigation ol {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 30px !important;
+        padding: 0 !important;
+    }
+
+    .navigation ol li a {
+        font-size: 24px !important;
+    }
+
+
+    .icons_flex {
+        display: flex !important;
+        flex-direction: row !important;
+        gap: 25px !important;
+        margin-top: 40px !important;
+    }
+
+
+    .burger-btn.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg) !important;
+    }
+
+    .burger-btn.active span:nth-child(2) {
+        opacity: 0 !important;
+    }
+
+    .burger-btn.active span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg) !important;
+    }
+
+
+
+    .one {
+        height: 500px;
+        padding-top: 250px;
+        background-size: cover;
+    }
+
+    .main-title,
+    .one h1 {
+        position: static;
+        font-size: 32px;
+        margin: 40px;
+        width: 90%;
+        margin-top: -5px;
+    }
+
+    .line1 {
+        font-size: 38px;
+    }
+
+    .line2 {
+        font-size: 38px;
+    }
+
+    .script-title1 {
+        position: static;
+        display: block !important;
+        font-size: 35px !important;
+        margin: 10px auto !important;
+        text-align: right;
+        padding-right: 10%;
+
+    }
+
+    .btn {
+        margin: 200px auto !important;
+        width: 80% !important;
+        max-width: 300px;
+        display: block !important;
+        border-radius: 15px;
+    }
+
+    .btn_two {
+        margin: 20px auto !important;
+        width: 80% !important;
+        max-width: 300px;
+        display: block !important;
+        border-radius: 15px;
+    }
+
+    .knopca {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .script-title {
+        font-size: 35px;
+    }
+
+    .item-num {
+        font-size: 15px;
+        margin-bottom: 15px;
+    }
+
+    .two_flex h3 {
+        font-size: 20px;
+    }
+
+    .card-text {
+        font-size: 20px;
+        text-align: left;
+        padding-right: 10%;
+
+    }
+
+    .two_flex {
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 40px !important;
+        max-width: 100% !important;
+    }
+
+    .history-card {
+        width: 90% !important;
+        margin-top: 0 !important;
+        text-align: center;
+    }
+
+    .history-card:nth-child(2),
+    .history-card:nth-child(3) {
+        margin-top: 0 !important;
+    }
+
+
+    .three_flex,
+    .dop-flex {
+        flex-direction: column !important;
+        align-items: center !important;
+        width: 100% !important;
+        gap: 40px !important;
+    }
+
+    .catalog {
+        width: 90% !important;
+        max-width: 350px !important;
+        margin: 0 auto !important;
+        height: auto !important;
+    }
+
+    .product-img,
+    .image-container img {
+        width: 100% !important;
+        height: auto !important;
+        border-radius: 21px !important;
+    }
+
+    .image-container .heart-icon {
+        width: 25px !important;
+        height: 25px !important;
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        z-index: 5;
+    }
+
+    .catalog p {
+        margin-bottom: 15px !important;
+    }
+
+    .button_catalog {
+        flex-direction: row !important;
+        justify-content: space-between !important;
+    }
+
+
+    .footer_container {
+        flex-direction: column !important;
+        text-align: left !important;
+        gap: 30px !important;
+    }
+
+    .footer_column1 {
+        order: 1;
+    }
+
+    .footer_column2 {
+        order: 2;
+    }
+
+    .footer_column3 {
+        order: 3;
+    }
+
+    .footer_column4 {
+        order: 4;
+    }
+
+    .footer_column1,
+    .footer_column2,
+    .footer_column3,
+    .footer_column4 {
+        width: 100% !important;
+    }
+}
+
+.burger-menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 20px;
+    cursor: pointer;
+    z-index: 2000;
+}
+
+.burger-menu span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: #160F0D;
+    border-radius: 3px;
+    transition: 0.3s;
+}

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление заказа</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <div class="header">
+                <a href="/" class="logo-link">
+                    <img src="img/логотип для сайта.svg" alt="Логотип" class="logo-img">
+                </a>
+                 <button class="burger-btn" id="burgerBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+                <nav class="navigation">
+                    <ol>
+                        <li>
+                            <a href="index.html">Главная</a>
+                        </li>
+                        <li>
+                            <a href="#">О нас</a>
+                        </li>
+                        <li>
+                            <a href="index3.html">Каталог</a>
+                        </li>
+                        <li>
+                            <a href="#">Контакты</a>
+                        </li>
+                        <li>
+                            <a href="#">Возврат</a>
+                        </li>
+                        <div class="icons_flex">
+                            <img src="img/избранное.svg" alt="Избранное">
+                            <img src="img/корзина.svg" alt="Корзина">
+                            <img src="img/лк.svg" alt="Личный кабинет">
+                        </div>
+
+                    </ol>
+
+                </nav>
+            </div>
+        </div>
+
+    </header>
+
+    <section class="order">
+        <div class="container">
+            <h1 class="order-title">Ваш заказ:</h1>
+            <div class="order-line"></div>
+
+            <div class="card1">
+                <div class="cart-item">
+                    <img src="img/карточка1корзина.svg" alt="Колье" class="card-img">
+
+                    <div class="card1-info">
+                        <h3 class="card-name">Колье «Сердце гор»</h3>
+                        <h3 class="card-name2">Золото, кварц</h3>
+                        <p class="card-opis">Элегантное колье из натурального кварца, гармония природных камней,
+                            создающая уникальный стиль и положительную энергию.</p>
+                        <span class="number">55178543</span>
+                    </div>
+
+                    <div class="card-controls">
+                        <div class="kolvo">
+                            <button class="kolvo-btn">—</button>
+                            <span class="kolvo-num">1</span>
+                            <button class="kolvo-btn2">+</button>
+
+                        </div>
+                        <div class="price-box" data-price="7750">7750</div>
+                    </div>
+                    <button class="delete-btn">
+                        <img src="img/delete.svg" alt="Удалить">
+                    </button>
+                </div>
+                <div class="cart-item">
+                    <img src="img/15.png" alt="Кофейная пара Скала " class="card-img">
+
+                    <div class="card2-info">
+                        <h3 class="card-name">Кофейная пара «Скала» </h3>
+                        <h3 class="card-name2">Фактурная керамика, серый</h3>
+                        <p class="card-opis">Уникальная кофейная пара из фактурной глины, согревающая теплом натуральных материалов и изяществом национального узора.</p>
+                        <span class="number">55178243</span>
+                    </div>
+                    <div class="card-controls">
+                        <div class="kolvo">
+                            <button class="kolvo-btn">—</button>
+                            <span class="kolvo-num">1</span>
+                            <button class="kolvo-btn2">+</button>
+
+                        </div>
+                        <div class="price-box" data-price="3500">3500</div>
+
+                    </div>
+                    <button class="delete-btn">
+                        <img src="img/delete.svg" alt="Удалить">
+                    </button>
+                </div>
+            </div>
+
+            <div class="order-footer">
+                <div class="order-notes">
+                    <p>Отправка заказа в течение 2-3 дней.</p>
+                    <p>*Изделие по предзаказу изготавливается в течение 14 рабочих дней</p>
+                </div>
+
+
+            </div>
+            <div class="footer-divider"></div>
+            <div class="total-sum">
+                <h2>Сумма: 11 250 ₽</h2>
+            </div>
+        </div>
+    </section>
+
+    <section class="dop">
+
+        <h2 class="section-title">Добавить к заказу</h2>
+
+        <div class="three_flex">
+            <article class="catalog">
+                <div class="image-container">
+                    <img src="img/сбор.svg" alt="Сбор трав" width="100%">
+                    <img src="img/heart_white.svg" alt="Избранное" class="heart-icon">
+                </div>
+                <p>Сбор трав «Кавказский»</p>
+                <p>900 ₽</p>
+                <div class="button_catalog">
+                    <button class="btn_four">Подробнее</button>
+                    <button class="btn_three"><img src="img/кнопка купить.svg" alt="Корзина">
+                    </button>
+
+                </div>
+            </article>
+
+            <article class="catalog">
+                <div class="image-container">
+                    <img src="img/упаковка.svg" alt="упаковка" width="100%">
+                    <img src="img/heart_white.svg" alt="Избранное" class="heart-icon">
+                </div>
+                <p>Подарочная упаковка из дерева</p>
+                <p>700 ₽</p>
+                <div class="button_catalog">
+                    <button class="btn_four">Подробнее</button>
+                    <button class="btn_three"><img src="img/кнопка купить.svg" alt="Корзина">
+                    </button>
+
+                </div>
+            </article>
+        </div>
+
+    </section>
+
+
+
+    <section class="oform">
+
+        <h2 class="section-title">Данные:</h2>
+        <div class="container">
+            <form class="order-form">
+                <div class="inputs-container">
+                    <input type="text" class="input-field" placeholder="ФИО">
+                    <input type="email" class="input-field" placeholder="Email">
+                    <input type="tel" class="input-field" placeholder="Номер телефона">
+                </div>
+
+                <div class="form-footer">
+                    <button type="submit" class="btn-submit">ОФОРМИТЬ</button>
+                </div>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div class="footer_container">
+            <div class="footer_column1">
+                <div class="logo_footer">Хӕдзар</div>
+            </div>
+
+            <div class="footer_column2">
+                <h4 class="footer_title">Покупателям</h4>
+                <p class="footer_text">возврат</p>
+            </div>
+
+            <div class="footer_column3">
+                <h4 class="footer_title">Контакты</h4>
+                <p class="footer_text">+7(993)-475-23-33</p>
+                <a href="mailto:zakaz@haezar.ru" class="footer_link">zakaz@haezar.ru</a>
+            </div>
+
+            <div class="footer_column4">
+                <h4 class="footer_title">Адрес</h4>
+                <p class="footer_text">г. Владикавказ, Проспект Мира, 34а, корпус 1</p>
+                <p class="footer_text">график работы: пн-сб 11:00—19:00</p>
+            </div>
+        </div>
+        <img src="img/line.svg" class="separator-line" alt="разделитель">
+        <div class="footer_bottom">
+            <img src="img/tg.svg" alt="Телеграмм">
+            <img src="img/vk.svg" alt="Вконтакте">
+        </div>
+    </footer>
+    <script>
+       
+        const cartItems = document.querySelectorAll('.cart-item');
+
+        cartItems.forEach(item => {
+            const btnMinus = item.querySelector('.kolvo-btn');
+            const btnPlus = item.querySelector('.kolvo-btn2');
+            const kolvoNum = item.querySelector('.kolvo-num');
+            const priceBox = item.querySelector('.price-box');
+
+            
+            const unitPrice = parseInt(priceBox.getAttribute('data-price'));
+
+            
+            function updatePrice(count) {
+                const totalPrice = count * unitPrice;
+                
+                priceBox.innerText = totalPrice.toLocaleString('ru-RU') + ' ₽';
+            }
+
+            
+            btnPlus.addEventListener('click', () => {
+                let count = parseInt(kolvoNum.innerText);
+                count++;
+                kolvoNum.innerText = count;
+                updatePrice(count);
+            });
+
+            
+            btnMinus.addEventListener('click', () => {
+                let count = parseInt(kolvoNum.innerText);
+                if (count > 1) { // Не даем уйти в ноль или минус
+                    count--;
+                    kolvoNum.innerText = count;
+                    updatePrice(count);
+                }
+            });
+        });
+    </script>
+<script>
+    const burgerBtn = document.getElementById('burgerBtn');
+    const navigation = document.querySelector('.navigation');
+
+    
+    burgerBtn.addEventListener('click', () => {
+        burgerBtn.classList.toggle('active');
+        navigation.classList.toggle('active');
+    });
+
+   
+    document.querySelectorAll('.navigation a').forEach(link => {
+        link.addEventListener('click', () => {
+            burgerBtn.classList.remove('active');
+            navigation.classList.remove('active');
+        });
+    });
+</script>
+
+</body>
+
+</html>
